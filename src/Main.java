@@ -40,7 +40,7 @@ public class Main {
                         } else if (taxEarningsMinusSpendings(earnings, spendings) > taxEarningsPercent(earnings)) {
                             System.out.println("Мы советуем Вам УСН доходы");
                             System.out.println("Ваш налог составит: " + taxEarningsPercent(earnings) + " рублей");
-                            System.out.println("Налог на другой системе: " + (taxEarningsMinusSpendings(earnings, spendings) + " рублей"));
+                            System.out.println("Налог на другой системе: " + taxEarningsMinusSpendings(earnings, spendings) + " рублей");
                             System.out.println("Экономия: " + (taxEarningsMinusSpendings(earnings, spendings) - taxEarningsPercent(earnings)) + " рублей");
                         } else {
                             System.out.println("Можете выбрать любую систему налогообложения");
